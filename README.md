@@ -1,28 +1,30 @@
-<div align="center">
+<img src="horizon.svg" width="100%" alt="Joel Smith • Freelance developer and AI and data science student in Tamil Nadu, India">
 
-<img src="header.svg" width="100%" alt="Joel Smith M — AI & Data Science Engineer"/>
+I build web applications and AI tools for clients. As a **freelance developer**, I’ve delivered **three client projects**, from defining requirements to deploying the finished software.
 
-<img src="stack.svg" width="100%" alt="Tech stack"/>
+I study AI and Data Science at **Karunya Institute of Technology and Sciences**. At Forge Innovation Venture, I built workflows that connected language models to external APIs using LangChain and n8n.
 
-<img src="about.svg" width="100%" alt="Building intelligent systems at the intersection of machine learning, backend engineering and real-world impact"/>
+## Selected work
 
-<a href="https://github.com/joelsmith-00?tab=repositories"><img src="projects.svg" width="100%" alt="Featured projects"/></a>
+<table>
+<tr>
+<td width="76" align="center"><img src="nearby.svg" width="52" alt=""></td>
+<td width="900"><strong>NearBee</strong><br>Connects people with verified service providers in their area.</td>
+</tr>
+<tr>
+<td width="76" align="center"><img src="dental.svg" width="52" alt=""></td>
+<td width="900"><strong>DentAI</strong><br>Uses deep learning to flag possible cavities and other defects in dental images.</td>
+</tr>
+<tr>
+<td width="76" align="center"><img src="terminal.svg" width="52" alt=""></td>
+<td width="900"><strong><a href="https://github.com/joelsmith-00/spark_cli">Spark CLI</a></strong><br>Searches local files, reads PDFs and automates browser tasks from the terminal.</td>
+</tr>
+<tr>
+<td width="76" align="center"><img src="paper.svg" width="52" alt=""></td>
+<td width="900"><strong><a href="https://github.com/joelsmith-00/HUMANIZER-MAIN">Humanizer Pro</a></strong><br>Helps students revise drafts, check citations and format academic papers.</td>
+</tr>
+</table>
 
-<img src="experience.svg" width="100%" alt="Experience"/>
+**Toolkit** &nbsp; Python · SQL · FastAPI · React · TypeScript · Docker
 
-<img src="recognition.svg" width="100%" alt="Recognition"/>
-
-<img src="certifications.svg" width="100%" alt="Certifications"/>
-
-<img src="https://streak-stats.demolab.com?user=joelsmith-00&theme=dark&hide_border=true&background=0B0F15&ring=2DD4BF&fire=8B5CF6&currStreakLabel=2DD4BF&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=6E7681&stroke=1F2933&border_radius=18" width="560" alt="GitHub contributions and streak"/>
-
-<img src="focus.svg" width="100%" alt="Core focus"/>
-
-<a href="https://github.com/joelsmith-00"><img src="btn-github.svg" height="42" alt="GitHub"/></a>
-<a href="https://linkedin.com/in/joelsmith-00"><img src="btn-linkedin.svg" height="42" alt="LinkedIn"/></a>
-<a href="https://github.com/joelsmith-00"><img src="btn-portfolio.svg" height="42" alt="Portfolio"/></a>
-<a href="mailto:joelsmith-00@email.com"><img src="btn-email.svg" height="42" alt="Email"/></a>
-
-<img src="footer.svg" width="100%" alt="Build AI that doesn't just compute — it understands."/>
-
-</div>
+[Portfolio](https://joelsmith.tech) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/joelsmith-00/) &nbsp; / &nbsp; [All repositories](https://github.com/joelsmith-00?tab=repositories) &nbsp; / &nbsp; [Discuss a project](mailto:joelsmith@karunya.edu.in)

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<style>
+@keyframes rise{to{transform:translateY(-17px)}}
+@keyframes scan{to{transform:translateY(42px)}}
+@keyframes pulse{to{opacity:.12}}
+@keyframes drift{to{transform:translateX(38px)}}
+@keyframes write{to{stroke-dashoffset:-80}}
+.sun{animation:rise 12s ease-in-out infinite alternate}
+.cloud{animation:drift 16s ease-in-out infinite alternate}
+.light{animation:pulse 3s ease-in-out infinite alternate}
+.scan{animation:scan 4s ease-in-out infinite alternate}
+.pen{animation:write 8s linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="80" height="80" rx="8" fill="#182f44"/><g fill="none" stroke="#eae5db" stroke-width="1.8" stroke-linejoin="round"><path d="M40 22C20 12 16 29 23 40C28 49 25 61 32 61C36 61 35 44 40 44S44 61 48 61C55 61 52 49 57 40C64 29 60 12 40 22Z"/><path d="M13 25V13H25M55 13H67V25M13 55V67H25M55 67H67V55" opacity=".45"/><path class="scan" stroke="#edb587" d="M12 19H68"/></g></svg>
